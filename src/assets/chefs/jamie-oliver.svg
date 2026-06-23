@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Jamie Oliver portrait illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#2a2010"/>
+      <stop offset="0.55" stop-color="#050505"/>
+      <stop offset="1" stop-color="#f5c96b" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="25%" r="55%">
+      <stop offset="0" stop-color="#fff2bd" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f5c96b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="230" r="290" fill="url(#halo)"/>
+  <circle cx="400" cy="315" r="132" fill="#e2b98f"/>
+  <path d="M250 312c34-126 105-166 185-154 76 11 122 63 130 154-42-45-87-67-139-65-72 2-129 24-176 65z" fill="#2f2418"/>
+  <circle cx="352" cy="328" r="13" fill="#17110a"/>
+  <circle cx="448" cy="328" r="13" fill="#17110a"/>
+  <path d="M355 386c35 27 69 27 103 0" fill="none" stroke="#6b351f" stroke-width="16" stroke-linecap="round"/>
+  <path d="M214 700c24-143 105-222 186-222s162 79 186 222H214z" fill="#f8f2e7"/>
+  <path d="M292 520l108 130 108-130" fill="none" stroke="#f5c96b" stroke-width="34" stroke-linejoin="round"/>
+  <rect x="240" y="70" width="320" height="105" rx="45" fill="#f8f2e7"/>
+  <circle cx="325" cy="92" r="55" fill="#f8f2e7"/>
+  <circle cx="475" cy="92" r="55" fill="#f8f2e7"/>
+  <text x="400" y="735" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="900" fill="#f5c96b">JO</text>
+</svg>
